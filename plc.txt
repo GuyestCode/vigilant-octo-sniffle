@@ -1,9 +1,0 @@
-DATABASE_URL=postgresql://postgres.hxoihtpgfqcxqeofkmep:aZIGJtTZ8hmrcknA@aws-1-eu-west-1.pooler.supabase.com:5432/postgres
-
-# --- Email (Nodemailer) ---
-SMTP_FROM=support@santanderbankch.com
-SMTP_HOST=smtp.resend.com
-SMTP_PORT=465
-SMTP_SECURE=true
-SMTP_USER=resend
-SMTP_PASS=re_7gmL11Gw_Zbqjtg7bDpCWzVATuHRjVdVT
